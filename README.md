@@ -14,6 +14,7 @@
 | 행사·참여형 | [감정 얼굴 그리기 벽](https://yeon51422777-maker.github.io/face-wall/index.html) | QR로 그린 얼굴이 대형 스크린에 등장하는 참여형 벽 |
 | 행사·참여형 | [LUCKY GRAB 공잡기](https://yeon51422777-maker.github.io/lucky-grab/#solo) | 떠다니는 공을 잡아 순서나 경품을 뽑는 게임 |
 | 행사·참여형 | [한성 편지쓰기](https://yeon51422777-maker.github.io/letter/screen.html) | 폰에서 쓴 편지가 대형 화면 편지 벽에 붙는 앱 |
+| 행사·참여형 | [우리반 네컷사진관](https://yeon51422777-maker.github.io/photobooth/) | 웹캠으로 찍고 꾸며 인쇄까지 하는 교실 네컷 사진관 |
 | 체험·놀이 | [꽃 마법봉](https://yeon51422777-maker.github.io/camera-apps/flower.html) | 손가락을 움직이면 꽃이 피어나는 손 인식 그리기 |
 | 체험·놀이 | [크리스마스 손 마법](https://gregarious-dolphin-da280c.netlify.app/) | 손가락 개수에 따라 빛가루가 트리·눈사람으로 변신 |
 | 업무 도구 | [AI 졸음방지 스터디 캠](https://yeon51422777-maker.github.io/camera-apps/study.html) | 웹캠으로 졸음을 감지해 알려 주는 공부 도우미 |
